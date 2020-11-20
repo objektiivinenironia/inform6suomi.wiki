@@ -1,1 +1,1 @@
-(ei wikiä) ks. https://github.com/objektiivinenironia/inform6suomi/dok/
+(ei wikiä) https://github.com/objektiivinenironia/inform6suomi/tree/master/dok
